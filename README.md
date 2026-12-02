@@ -110,10 +110,10 @@ The website is designed to support:
 https://www.instagram.com/royal_.stores/
 
 **Website:**  
-https://FebriBond.netlify.app
+https://fabribond.netlify.app
 
 **Store:**  
-https://MahinSyed.github.io
+https://mahinsaiyed.github.io
 
 ---
 
@@ -131,13 +131,15 @@ The project is built as a frontend-based website and can be deployed using stati
 ## Project Structure
 
 ```text
-FABRIBOND PLUS WEBSITE/
+FABRIBONS/
 │
 ├── images/
 │   ├── fabribond-web-panal-1.png
 │   ├── FB-BG-poster-1.png
+│   ├── Nav-logo-image.png
 │   └── bg-img-for-web.png
 │
-├── fabriBond_plus_website.html
+├── index.html
 │
 └── README.md
+```
